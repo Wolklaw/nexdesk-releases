@@ -1,5 +1,7 @@
 <h1 align="center">NexDesk</h1>
 
+> **Spark Remote is becoming NexDesk.** The first version under the new name (0.2.0) is not published yet. Until it is, the download below is the last Spark Remote version, 0.1.7: the files are named `spark-remote-setup.exe` and `spark-remote-portable.exe`.
+
 <p align="center">
   <b>Remote desktop for Windows, in English and French.</b><br>
   Reach your computers from anywhere, or help someone on theirs. No VPN and no open ports.
@@ -50,7 +52,7 @@ This repository holds the Windows installer and this guide. The source code is n
 
 ## Install
 
-1. [Download `nexdesk-setup.exe`](https://github.com/Wolklaw/nexdesk-releases/releases/latest) from the latest release.
+1. [Download `spark-remote-setup.exe`](https://github.com/Wolklaw/nexdesk-releases/releases/latest) from the latest release.
 2. Run it. The installer is not signed yet, so Windows SmartScreen shows "Windows protected your PC". Choose **More info**, then **Run anyway**.
 3. Choose English or French.
 4. Choose who it is for: only you (no administrator rights needed), or everyone on the computer (asks for administrator rights).
@@ -62,7 +64,7 @@ This repository holds the Windows installer and this guide. The source code is n
 Each release has a `SHA256SUMS` file. To check your download, run this in PowerShell and compare the result with the line in that file:
 
 ```powershell
-Get-FileHash .\nexdesk-setup.exe -Algorithm SHA256
+Get-FileHash .\spark-remote-setup.exe -Algorithm SHA256
 ```
 
 To remove it: **Settings > Apps > NexDesk > Uninstall**. The uninstaller asks whether to delete your settings too, and keeps them by default.
@@ -126,7 +128,7 @@ NexDesk was called Spark Remote until version 0.2.0. Published by Wolklaw Techno
 
 > **Préversion.** C'est la première version publique. Essayez-la gratuitement sur vos propres ordinateurs avant d'acheter une licence, et écrivez-moi si quelque chose ne marche pas.
 
-- **Télécharger :** prenez `nexdesk-setup.exe` dans la [dernière version](https://github.com/Wolklaw/nexdesk-releases/releases/latest). L'installateur n'est pas encore signé : Windows SmartScreen affiche « Windows a protégé votre ordinateur ». Choisissez **Informations complémentaires**, puis **Exécuter quand même**.
+- **Télécharger :** prenez `spark-remote-setup.exe` dans la [dernière version](https://github.com/Wolklaw/nexdesk-releases/releases/latest). L'installateur n'est pas encore signé : Windows SmartScreen affiche « Windows a protégé votre ordinateur ». Choisissez **Informations complémentaires**, puis **Exécuter quand même**.
 - **Gratuit pour un usage personnel**, sur un maximum de 5 ordinateurs.
 - **Entreprises :** **90 $ CAD par année** pour 5 ordinateurs, puis **12 $ CAD par année** par ordinateur de plus. Seuls les ordinateurs auxquels on se connecte comptent. Taxes en sus s'il y a lieu.
 - **Acheter une licence :** [gestiondirecte.wolklaw.dev/nexdesk](https://gestiondirecte.wolklaw.dev/nexdesk). La clé s'affiche sur la page et vous est aussi envoyée par courriel. Déjà client GestionDirecte ? Ajoutez NexDesk depuis la page de votre compte.
