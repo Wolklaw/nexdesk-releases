@@ -62,8 +62,7 @@ This repository holds the Windows installer and this guide. The source code is n
 Each release has a `SHA256SUMS` file. To check your download, run this in PowerShell and compare the result with the line in that file:
 
 ```powershell
-Get-FileHash .
-exdesk-setup.exe -Algorithm SHA256
+Get-FileHash .\nexdesk-setup.exe -Algorithm SHA256
 ```
 
 To remove it: **Settings > Apps > NexDesk > Uninstall**. The uninstaller asks whether to delete your settings too, and keeps them by default.
