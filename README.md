@@ -51,7 +51,7 @@ This repository holds the Windows installer and this guide. The source code is n
 ## Install
 
 1. [Download `nexdesk-setup.exe`](https://github.com/Wolklaw/nexdesk-releases/releases/latest/download/nexdesk-setup.exe). To only receive help without installing anything, take [`nexdesk-portable.exe`](https://github.com/Wolklaw/nexdesk-releases/releases/latest/download/nexdesk-portable.exe) instead.
-2. Run it. The installer is not signed yet, so Windows SmartScreen shows "Windows protected your PC". Choose **More info**, then **Run anyway**.
+2. Run it. It is signed, but Windows SmartScreen may still show "Windows protected your PC" for a new file. If it does, choose **More info**, then **Run anyway**.
 3. Choose English or French.
 4. Choose who it is for: only you (no administrator rights needed), or everyone on the computer (asks for administrator rights).
 5. Choose a look: **Spark** or **Professional**.
@@ -107,7 +107,7 @@ The license renews every year. The code stays the same: NexDesk fetches the rene
 ## Good to know
 
 - 64-bit Windows only.
-- The installer is not code-signed yet, so the SmartScreen warning above is expected.
+- The Windows files are code-signed since 0.4.1. The publisher shown is Rock Lebrun. SmartScreen can still warn you about a file that few people have downloaded.
 - With free personal use, a session only works when the two computers can reach each other directly. That depends on both networks; some office firewalls and proxies block it, and that is what the business license's server fallback is for.
 - Installing for everyone on the computer adds an option to accept direct connections from your local network. You don't need it for normal use.
 - No account is needed to connect. A free account lets you save computers in your list.
@@ -126,7 +126,7 @@ NexDesk was called Spark Remote until version 0.2.0. Published by Wolklaw Techno
 
 > **Préversion.** C'est la première version publique. Essayez-la gratuitement sur vos propres ordinateurs avant d'acheter une licence, et écrivez-moi si quelque chose ne marche pas.
 
-- **Télécharger :** [`nexdesk-setup.exe`](https://github.com/Wolklaw/nexdesk-releases/releases/latest/download/nexdesk-setup.exe). L'installateur n'est pas encore signé : Windows SmartScreen affiche « Windows a protégé votre ordinateur ». Choisissez **Informations complémentaires**, puis **Exécuter quand même**.
+- **Télécharger :** [`nexdesk-setup.exe`](https://github.com/Wolklaw/nexdesk-releases/releases/latest/download/nexdesk-setup.exe). L'installateur est signé, mais Windows SmartScreen peut quand même afficher « Windows a protégé votre ordinateur » pour un fichier récent. Dans ce cas, choisissez **Informations complémentaires**, puis **Exécuter quand même**.
 - **Gratuit pour un usage personnel** : connectez-vous à autant d'ordinateurs que vous voulez et, avec un compte gratuit, enregistrez-en jusqu'à 4.
 - **Entreprises :** **90 $ CAD par année** avec 5 ordinateurs enregistrés, puis **12 $ CAD par année** par ordinateur de plus. Taxes en sus s'il y a lieu.
 - **Acheter une licence :** [gestiondirecte.wolklaw.dev/nexdesk](https://gestiondirecte.wolklaw.dev/nexdesk). Le code de licence s'affiche sur la page et vous est aussi envoyé par courriel. Déjà client GestionDirecte ? Ajoutez NexDesk depuis la page de votre compte.
